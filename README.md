@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Vijay Vajjiparti 👋
 
-<!--
-**vijayvajjiparti-create/vijayvajjiparti-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Cyber Security Student at Raghu Engineering College
 
-Here are some ideas to get you started:
+## About Me
+- 🔐 Interested in Cybersecurity and Information Security
+- 💻 Learning Python, C, Java and Linux
+- 🌐 Exploring Computer Networking and Network Security
+- 🚀 Building practical cybersecurity projects
+- 🎯 Looking for Cybersecurity Internship Opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Programming: Python, C, Java
+- Operating Systems: Linux
+- Networking: Computer Networking
+
+## Current Learning
+- Linux Fundamentals
+- Networking Fundamentals
+- Python for Cybersecurity
+- Ethical Hacking Fundamentals
+
+## Goals
+To develop strong software engineering and cybersecurity skills through continuous learning and practical projects.
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/vijay-vajjiparti-8540001ba/
